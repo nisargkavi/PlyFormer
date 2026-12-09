@@ -1,12 +1,27 @@
+<div align="center">
+
+<img src="assets/plyformer-logo.svg" width="88" height="88" alt="" />
+
 # PlyFormer
 
-PlyFormer is my first model-training project. I started it out of curiosity about how a small model learns to play chess.
+**A 3.66 MB chess transformer trained from scratch on Apple silicon.**
 
-I trained this **913,545-parameter transformer** from scratch on **19,903,423 Lichess positions**. The saved weights are **3.66 MB**, and one training pass took **45 minutes 30 seconds** on my Apple M5 Pro with 24 GB of unified memory.
+<a href="https://huggingface.co/nisargkavi/PlyFormer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://huggingface.co/datasets/huggingface/badges/resolve/main/model-on-hf-md-dark.svg" />
+    <img alt="Model on Hugging Face" src="https://huggingface.co/datasets/huggingface/badges/resolve/main/model-on-hf-md.svg" height="24" />
+  </picture>
+</a>
+
+[Play locally](#play-in-your-browser) · [Watch the demo](#head-to-head-demo)
 
 Trained by [Nisarg Kavi](https://nisargkavi.in).
 
-[Download the original checkpoint and local game on Hugging Face](https://huggingface.co/nisargkavi/PlyFormer)
+</div>
+
+PlyFormer is my first model-training project. I started it out of curiosity about how a small model learns to play chess.
+
+I trained this **913,545-parameter transformer** from scratch on **19,903,423 Lichess positions**. One training pass took **45 minutes 30 seconds** on my Apple M5 Pro with 24 GB of unified memory.
 
 ## Head-to-head demo
 
