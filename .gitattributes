@@ -1,0 +1,2 @@
+# web/game.js is compiled from web/game.ts (npm run build), so GitHub excludes it from language stats.
+web/game.js linguist-generated=true

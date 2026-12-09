@@ -1,0 +1,73 @@
+name: Sync to Hugging Face
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/sync-hugging-face.yml
+      - docs/hugging-face-model-card.md
+      - assets/plyformer-logo.svg
+      - benchmark/validation-10k.npz
+      - model.py
+      - play.py
+      - plyformer.py
+      - requirements.txt
+      - web/game.css
+      - web/game.js
+      - web/index.html
+      - weights/model-config.json
+      - weights/plyformer.safetensors
+  workflow_dispatch:
+
+concurrency:
+  group: plyformer-hugging-face
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'nisargkavi/PlyFormer' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+
+      - name: Stage the public model release
+        shell: bash
+        run: |
+          set -euo pipefail
+          release_dir="$RUNNER_TEMP/plyformer-hub"
+          files=(
+            assets/plyformer-logo.svg
+            benchmark/validation-10k.npz
+            model.py
+            play.py
+            plyformer.py
+            requirements.txt
+            web/game.css
+            web/game.js
+            web/index.html
+            weights/model-config.json
+            weights/plyformer.safetensors
+          )
+          for file in "${files[@]}"; do
+            destination="$release_dir/$file"
+            mkdir -p "$(dirname "$destination")"
+            cp "$file" "$destination"
+          done
+          cp docs/hugging-face-model-card.md "$release_dir/README.md"
+          printf 'RELEASE_DIR=%s\n' "$release_dir" >> "$GITHUB_ENV"
+
+      - name: Install the Hugging Face CLI
+        run: python -m pip install huggingface_hub==2.6.0
+
+      - name: Publish the model release
+        env:
+          HF_OIDC_RESOURCE: nisargkavi/PlyFormer
+        run: hf upload "$HF_OIDC_RESOURCE" "$RELEASE_DIR" . --commit-message "Sync from GitHub ${GITHUB_SHA::7}"

@@ -65,6 +65,15 @@ Use `--no-browser` to print the local URL without opening a tab, or `--port 8766
 
 The first command prints `PlyFormer chooses e4 (e2e4)` for the starting position. Pass `--fen` to try another board.
 
+### Edit the web UI
+
+The browser game is written in TypeScript in `web/game.ts`. Playing needs no Node.js setup because the compiled `web/game.js` is committed. After you change `web/game.ts`, rebuild it with Node.js 20 or later:
+
+```sh
+npm install
+npm run build
+```
+
 ## Model and training
 
 I started with a small CNN in Google Colab to learn how to encode boards, train a model, and reload a checkpoint. I then built PlyFormer and trained it from random weights on my Mac using Apple MLX.
