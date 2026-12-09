@@ -1,0 +1,8 @@
+{
+  "model": "PlyFormer",
+  "metric": "Exact Stockfish move agreement using each position\u2019s top legal move",
+  "positions": 10000,
+  "matches": 4939,
+  "match_rate": 0.4939,
+  "validation_sha256": "abb3cd965279cddbf2a7fa6a73a817ae039c216792dc76c230414ba47b87dba3"
+}

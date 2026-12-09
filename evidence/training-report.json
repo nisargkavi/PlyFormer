@@ -1,0 +1,39 @@
+{
+  "architecture": {
+    "width": 96,
+    "layers": 8,
+    "heads": 4,
+    "hidden_width": 256,
+    "policy_width": 48
+  },
+  "training_data": {
+    "snapshot": {
+      "url": "https://database.lichess.org/lichess_db_eval.jsonl.zst",
+      "etag": "\"6b0fc34a-54046f32a\"",
+      "last_modified": "Wed, 02 Dec 2026 07:05:46 GMT"
+    },
+    "holdout_sha256": "abb3cd965279cddbf2a7fa6a73a817ae039c216792dc76c230414ba47b87dba3",
+    "deduplication_encoding": "side-to-move piece, castling and en passant tokens",
+    "indices_sha256": "5cd31ca07f90de7be69c1e1173b6f70c89bbb4561f258c1072a58e0682435d73",
+    "positions": 19903423,
+    "original_positions": 9953387,
+    "fresh_positions": 9950036,
+    "earlier_training_inputs_removed_for_holdout": 341,
+    "fresh_training_inputs_removed_for_holdout": 121
+  },
+  "batch_size": 512,
+  "seed": 319,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0015,
+  "final_learning_rate": 0.00015,
+  "warmup_steps": 400,
+  "parameters": 913545,
+  "initial_weights_sha256": "d9a70d224bd1c95acd390496455606a4d97366e40fe0a5524e0fcbfba0aaee46",
+  "positions": 19903423,
+  "batches": 38874,
+  "seconds": 2730.0070790829923,
+  "loss": 1.7897136263903914,
+  "training_match_rate": 0.43067325655491523,
+  "precision": "BF16 body with FP32 weights and logits",
+  "runtime": "Apple M5 Pro GPU (MLX)"
+}

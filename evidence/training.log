@@ -1,0 +1,198 @@
+Fresh transformer weights · 913,545 parameters · 19,903,423 training positions.
+    25,600/19,903,423 · recent loss 6.223 · 5,647 positions/s · 58.7 min left
+   102,400/19,903,423 · recent loss 5.235 · 6,209 positions/s · 53.1 min left
+   204,800/19,903,423 · recent loss 4.318 · 6,451 positions/s · 50.9 min left
+   307,200/19,903,423 · recent loss 3.451 · 6,576 positions/s · 49.7 min left
+   409,600/19,903,423 · recent loss 2.959 · 6,687 positions/s · 48.6 min left
+   512,000/19,903,423 · recent loss 2.744 · 6,766 positions/s · 47.8 min left
+   614,400/19,903,423 · recent loss 2.614 · 6,831 positions/s · 47.1 min left
+   716,800/19,903,423 · recent loss 2.527 · 6,879 positions/s · 46.5 min left
+   819,200/19,903,423 · recent loss 2.456 · 6,919 positions/s · 46.0 min left
+   921,600/19,903,423 · recent loss 2.393 · 6,950 positions/s · 45.5 min left
+ 1,024,000/19,903,423 · recent loss 2.338 · 6,974 positions/s · 45.1 min left
+ 1,126,400/19,903,423 · recent loss 2.287 · 6,993 positions/s · 44.8 min left
+ 1,228,800/19,903,423 · recent loss 2.249 · 7,005 positions/s · 44.4 min left
+ 1,331,200/19,903,423 · recent loss 2.229 · 7,001 positions/s · 44.2 min left
+ 1,433,600/19,903,423 · recent loss 2.191 · 6,968 positions/s · 44.2 min left
+ 1,536,000/19,903,423 · recent loss 2.158 · 6,913 positions/s · 44.3 min left
+ 1,638,400/19,903,423 · recent loss 2.129 · 6,851 positions/s · 44.4 min left
+ 1,740,800/19,903,423 · recent loss 2.116 · 6,798 positions/s · 44.5 min left
+ 1,843,200/19,903,423 · recent loss 2.091 · 6,761 positions/s · 44.5 min left
+ 1,945,600/19,903,423 · recent loss 2.068 · 6,741 positions/s · 44.4 min left
+ 2,048,000/19,903,423 · recent loss 2.057 · 6,731 positions/s · 44.2 min left
+ 2,150,400/19,903,423 · recent loss 2.033 · 6,730 positions/s · 44.0 min left
+ 2,252,800/19,903,423 · recent loss 2.026 · 6,733 positions/s · 43.7 min left
+ 2,355,200/19,903,423 · recent loss 2.015 · 6,741 positions/s · 43.4 min left
+ 2,457,600/19,903,423 · recent loss 1.992 · 6,748 positions/s · 43.1 min left
+ 2,560,000/19,903,423 · recent loss 1.991 · 6,759 positions/s · 42.8 min left
+ 2,662,400/19,903,423 · recent loss 1.975 · 6,767 positions/s · 42.5 min left
+ 2,764,800/19,903,423 · recent loss 1.965 · 6,776 positions/s · 42.2 min left
+ 2,867,200/19,903,423 · recent loss 1.952 · 6,784 positions/s · 41.9 min left
+ 2,969,600/19,903,423 · recent loss 1.943 · 6,793 positions/s · 41.5 min left
+ 3,072,000/19,903,423 · recent loss 1.932 · 6,800 positions/s · 41.3 min left
+ 3,174,400/19,903,423 · recent loss 1.921 · 6,807 positions/s · 41.0 min left
+ 3,276,800/19,903,423 · recent loss 1.920 · 6,813 positions/s · 40.7 min left
+ 3,379,200/19,903,423 · recent loss 1.903 · 6,819 positions/s · 40.4 min left
+ 3,481,600/19,903,423 · recent loss 1.901 · 6,825 positions/s · 40.1 min left
+ 3,584,000/19,903,423 · recent loss 1.899 · 6,830 positions/s · 39.8 min left
+ 3,686,400/19,903,423 · recent loss 1.887 · 6,835 positions/s · 39.5 min left
+ 3,788,800/19,903,423 · recent loss 1.883 · 6,841 positions/s · 39.3 min left
+ 3,891,200/19,903,423 · recent loss 1.868 · 6,838 positions/s · 39.0 min left
+ 3,993,600/19,903,423 · recent loss 1.867 · 6,808 positions/s · 38.9 min left
+ 4,096,000/19,903,423 · recent loss 1.869 · 6,822 positions/s · 38.6 min left
+ 4,198,400/19,903,423 · recent loss 1.857 · 6,839 positions/s · 38.3 min left
+ 4,300,800/19,903,423 · recent loss 1.851 · 6,843 positions/s · 38.0 min left
+ 4,403,200/19,903,423 · recent loss 1.856 · 6,832 positions/s · 37.8 min left
+ 4,505,600/19,903,423 · recent loss 1.839 · 6,829 positions/s · 37.6 min left
+ 4,608,000/19,903,423 · recent loss 1.834 · 6,828 positions/s · 37.3 min left
+ 4,710,400/19,903,423 · recent loss 1.826 · 6,827 positions/s · 37.1 min left
+ 4,812,800/19,903,423 · recent loss 1.825 · 6,827 positions/s · 36.8 min left
+ 4,915,200/19,903,423 · recent loss 1.816 · 6,827 positions/s · 36.6 min left
+ 5,017,600/19,903,423 · recent loss 1.820 · 6,827 positions/s · 36.3 min left
+ 5,120,000/19,903,423 · recent loss 1.817 · 6,827 positions/s · 36.1 min left
+ 5,222,400/19,903,423 · recent loss 1.813 · 6,827 positions/s · 35.8 min left
+ 5,324,800/19,903,423 · recent loss 1.801 · 6,827 positions/s · 35.6 min left
+ 5,427,200/19,903,423 · recent loss 1.799 · 6,825 positions/s · 35.4 min left
+ 5,529,600/19,903,423 · recent loss 1.801 · 6,823 positions/s · 35.1 min left
+ 5,632,000/19,903,423 · recent loss 1.790 · 6,823 positions/s · 34.9 min left
+ 5,734,400/19,903,423 · recent loss 1.792 · 6,823 positions/s · 34.6 min left
+ 5,836,800/19,903,423 · recent loss 1.795 · 6,823 positions/s · 34.4 min left
+ 5,939,200/19,903,423 · recent loss 1.784 · 6,823 positions/s · 34.1 min left
+ 6,041,600/19,903,423 · recent loss 1.781 · 6,823 positions/s · 33.9 min left
+ 6,144,000/19,903,423 · recent loss 1.777 · 6,823 positions/s · 33.6 min left
+ 6,246,400/19,903,423 · recent loss 1.771 · 6,823 positions/s · 33.4 min left
+ 6,348,800/19,903,423 · recent loss 1.769 · 6,823 positions/s · 33.1 min left
+ 6,451,200/19,903,423 · recent loss 1.772 · 6,823 positions/s · 32.9 min left
+ 6,553,600/19,903,423 · recent loss 1.766 · 6,823 positions/s · 32.6 min left
+ 6,656,000/19,903,423 · recent loss 1.757 · 6,823 positions/s · 32.4 min left
+ 6,758,400/19,903,423 · recent loss 1.754 · 6,823 positions/s · 32.1 min left
+ 6,860,800/19,903,423 · recent loss 1.759 · 6,823 positions/s · 31.9 min left
+ 6,963,200/19,903,423 · recent loss 1.759 · 6,823 positions/s · 31.6 min left
+ 7,065,600/19,903,423 · recent loss 1.752 · 6,823 positions/s · 31.4 min left
+ 7,168,000/19,903,423 · recent loss 1.747 · 6,823 positions/s · 31.1 min left
+ 7,270,400/19,903,423 · recent loss 1.743 · 6,823 positions/s · 30.9 min left
+ 7,372,800/19,903,423 · recent loss 1.749 · 6,823 positions/s · 30.6 min left
+ 7,475,200/19,903,423 · recent loss 1.737 · 6,823 positions/s · 30.4 min left
+ 7,577,600/19,903,423 · recent loss 1.735 · 6,823 positions/s · 30.1 min left
+ 7,680,000/19,903,423 · recent loss 1.733 · 6,823 positions/s · 29.9 min left
+ 7,782,400/19,903,423 · recent loss 1.727 · 6,823 positions/s · 29.6 min left
+ 7,884,800/19,903,423 · recent loss 1.732 · 6,823 positions/s · 29.4 min left
+ 7,987,200/19,903,423 · recent loss 1.716 · 6,823 positions/s · 29.1 min left
+ 8,089,600/19,903,423 · recent loss 1.723 · 6,823 positions/s · 28.9 min left
+ 8,192,000/19,903,423 · recent loss 1.724 · 6,823 positions/s · 28.6 min left
+ 8,294,400/19,903,423 · recent loss 1.712 · 6,824 positions/s · 28.4 min left
+ 8,396,800/19,903,423 · recent loss 1.711 · 6,823 positions/s · 28.1 min left
+ 8,499,200/19,903,423 · recent loss 1.711 · 6,823 positions/s · 27.9 min left
+ 8,601,600/19,903,423 · recent loss 1.709 · 6,823 positions/s · 27.6 min left
+ 8,704,000/19,903,423 · recent loss 1.706 · 6,823 positions/s · 27.4 min left
+ 8,806,400/19,903,423 · recent loss 1.705 · 6,823 positions/s · 27.1 min left
+ 8,908,800/19,903,423 · recent loss 1.703 · 6,823 positions/s · 26.9 min left
+ 9,011,200/19,903,423 · recent loss 1.703 · 6,823 positions/s · 26.6 min left
+ 9,113,600/19,903,423 · recent loss 1.703 · 6,823 positions/s · 26.4 min left
+ 9,216,000/19,903,423 · recent loss 1.702 · 6,823 positions/s · 26.1 min left
+ 9,318,400/19,903,423 · recent loss 1.698 · 6,823 positions/s · 25.9 min left
+ 9,420,800/19,903,423 · recent loss 1.692 · 6,823 positions/s · 25.6 min left
+ 9,523,200/19,903,423 · recent loss 1.680 · 6,823 positions/s · 25.4 min left
+ 9,625,600/19,903,423 · recent loss 1.695 · 6,823 positions/s · 25.1 min left
+ 9,728,000/19,903,423 · recent loss 1.680 · 6,822 positions/s · 24.9 min left
+ 9,830,400/19,903,423 · recent loss 1.676 · 6,834 positions/s · 24.6 min left
+ 9,932,800/19,903,423 · recent loss 1.685 · 6,846 positions/s · 24.3 min left
+10,035,200/19,903,423 · recent loss 1.676 · 6,857 positions/s · 24.0 min left
+10,137,600/19,903,423 · recent loss 1.671 · 6,868 positions/s · 23.7 min left
+10,240,000/19,903,423 · recent loss 1.673 · 6,878 positions/s · 23.4 min left
+10,342,400/19,903,423 · recent loss 1.670 · 6,885 positions/s · 23.1 min left
+10,444,800/19,903,423 · recent loss 1.668 · 6,884 positions/s · 22.9 min left
+10,547,200/19,903,423 · recent loss 1.665 · 6,883 positions/s · 22.7 min left
+10,649,600/19,903,423 · recent loss 1.665 · 6,883 positions/s · 22.4 min left
+10,752,000/19,903,423 · recent loss 1.667 · 6,882 positions/s · 22.2 min left
+10,854,400/19,903,423 · recent loss 1.663 · 6,881 positions/s · 21.9 min left
+10,956,800/19,903,423 · recent loss 1.661 · 6,881 positions/s · 21.7 min left
+11,059,200/19,903,423 · recent loss 1.661 · 6,880 positions/s · 21.4 min left
+11,161,600/19,903,423 · recent loss 1.654 · 6,880 positions/s · 21.2 min left
+11,264,000/19,903,423 · recent loss 1.653 · 6,879 positions/s · 20.9 min left
+11,366,400/19,903,423 · recent loss 1.653 · 6,879 positions/s · 20.7 min left
+11,468,800/19,903,423 · recent loss 1.651 · 6,879 positions/s · 20.4 min left
+11,571,200/19,903,423 · recent loss 1.657 · 6,878 positions/s · 20.2 min left
+11,673,600/19,903,423 · recent loss 1.646 · 6,878 positions/s · 19.9 min left
+11,776,000/19,903,423 · recent loss 1.651 · 6,877 positions/s · 19.7 min left
+11,878,400/19,903,423 · recent loss 1.652 · 6,877 positions/s · 19.4 min left
+11,980,800/19,903,423 · recent loss 1.650 · 6,876 positions/s · 19.2 min left
+12,083,200/19,903,423 · recent loss 1.644 · 6,876 positions/s · 19.0 min left
+12,185,600/19,903,423 · recent loss 1.641 · 6,875 positions/s · 18.7 min left
+12,288,000/19,903,423 · recent loss 1.637 · 6,875 positions/s · 18.5 min left
+12,390,400/19,903,423 · recent loss 1.636 · 6,875 positions/s · 18.2 min left
+12,492,800/19,903,423 · recent loss 1.636 · 6,874 positions/s · 18.0 min left
+12,595,200/19,903,423 · recent loss 1.624 · 6,874 positions/s · 17.7 min left
+12,697,600/19,903,423 · recent loss 1.635 · 6,873 positions/s · 17.5 min left
+12,800,000/19,903,423 · recent loss 1.632 · 6,873 positions/s · 17.2 min left
+12,902,400/19,903,423 · recent loss 1.629 · 6,873 positions/s · 17.0 min left
+13,004,800/19,903,423 · recent loss 1.623 · 6,872 positions/s · 16.7 min left
+13,107,200/19,903,423 · recent loss 1.624 · 6,872 positions/s · 16.5 min left
+13,209,600/19,903,423 · recent loss 1.623 · 6,872 positions/s · 16.2 min left
+13,312,000/19,903,423 · recent loss 1.625 · 6,871 positions/s · 16.0 min left
+13,414,400/19,903,423 · recent loss 1.605 · 6,871 positions/s · 15.7 min left
+13,516,800/19,903,423 · recent loss 1.618 · 6,871 positions/s · 15.5 min left
+13,619,200/19,903,423 · recent loss 1.621 · 6,870 positions/s · 15.2 min left
+13,721,600/19,903,423 · recent loss 1.613 · 6,873 positions/s · 15.0 min left
+13,824,000/19,903,423 · recent loss 1.613 · 6,882 positions/s · 14.7 min left
+13,926,400/19,903,423 · recent loss 1.610 · 6,890 positions/s · 14.5 min left
+14,028,800/19,903,423 · recent loss 1.603 · 6,899 positions/s · 14.2 min left
+14,131,200/19,903,423 · recent loss 1.608 · 6,908 positions/s · 13.9 min left
+14,233,600/19,903,423 · recent loss 1.609 · 6,917 positions/s · 13.7 min left
+14,336,000/19,903,423 · recent loss 1.611 · 6,925 positions/s · 13.4 min left
+14,438,400/19,903,423 · recent loss 1.607 · 6,934 positions/s · 13.1 min left
+14,540,800/19,903,423 · recent loss 1.604 · 6,943 positions/s · 12.9 min left
+14,643,200/19,903,423 · recent loss 1.602 · 6,952 positions/s · 12.6 min left
+14,745,600/19,903,423 · recent loss 1.599 · 6,961 positions/s · 12.3 min left
+14,848,000/19,903,423 · recent loss 1.591 · 6,969 positions/s · 12.1 min left
+14,950,400/19,903,423 · recent loss 1.599 · 6,977 positions/s · 11.8 min left
+15,052,800/19,903,423 · recent loss 1.594 · 6,986 positions/s · 11.6 min left
+15,155,200/19,903,423 · recent loss 1.594 · 6,994 positions/s · 11.3 min left
+15,257,600/19,903,423 · recent loss 1.583 · 7,002 positions/s · 11.1 min left
+15,360,000/19,903,423 · recent loss 1.594 · 7,010 positions/s · 10.8 min left
+15,462,400/19,903,423 · recent loss 1.598 · 7,018 positions/s · 10.5 min left
+15,564,800/19,903,423 · recent loss 1.583 · 7,026 positions/s · 10.3 min left
+15,667,200/19,903,423 · recent loss 1.592 · 7,033 positions/s · 10.0 min left
+15,769,600/19,903,423 · recent loss 1.582 · 7,041 positions/s · 9.8 min left
+15,872,000/19,903,423 · recent loss 1.591 · 7,049 positions/s · 9.5 min left
+15,974,400/19,903,423 · recent loss 1.584 · 7,056 positions/s · 9.3 min left
+16,076,800/19,903,423 · recent loss 1.583 · 7,064 positions/s · 9.0 min left
+16,179,200/19,903,423 · recent loss 1.585 · 7,071 positions/s · 8.8 min left
+16,281,600/19,903,423 · recent loss 1.580 · 7,079 positions/s · 8.5 min left
+16,384,000/19,903,423 · recent loss 1.585 · 7,086 positions/s · 8.3 min left
+16,486,400/19,903,423 · recent loss 1.576 · 7,093 positions/s · 8.0 min left
+16,588,800/19,903,423 · recent loss 1.572 · 7,100 positions/s · 7.8 min left
+16,691,200/19,903,423 · recent loss 1.570 · 7,107 positions/s · 7.5 min left
+16,793,600/19,903,423 · recent loss 1.581 · 7,114 positions/s · 7.3 min left
+16,896,000/19,903,423 · recent loss 1.579 · 7,121 positions/s · 7.0 min left
+16,998,400/19,903,423 · recent loss 1.575 · 7,128 positions/s · 6.8 min left
+17,100,800/19,903,423 · recent loss 1.571 · 7,134 positions/s · 6.5 min left
+17,203,200/19,903,423 · recent loss 1.575 · 7,141 positions/s · 6.3 min left
+17,305,600/19,903,423 · recent loss 1.568 · 7,147 positions/s · 6.1 min left
+17,408,000/19,903,423 · recent loss 1.571 · 7,154 positions/s · 5.8 min left
+17,510,400/19,903,423 · recent loss 1.569 · 7,161 positions/s · 5.6 min left
+17,612,800/19,903,423 · recent loss 1.570 · 7,167 positions/s · 5.3 min left
+17,715,200/19,903,423 · recent loss 1.569 · 7,173 positions/s · 5.1 min left
+17,817,600/19,903,423 · recent loss 1.567 · 7,180 positions/s · 4.8 min left
+17,920,000/19,903,423 · recent loss 1.565 · 7,186 positions/s · 4.6 min left
+18,022,400/19,903,423 · recent loss 1.568 · 7,192 positions/s · 4.4 min left
+18,124,800/19,903,423 · recent loss 1.562 · 7,198 positions/s · 4.1 min left
+18,227,200/19,903,423 · recent loss 1.566 · 7,204 positions/s · 3.9 min left
+18,329,600/19,903,423 · recent loss 1.571 · 7,210 positions/s · 3.6 min left
+18,432,000/19,903,423 · recent loss 1.570 · 7,216 positions/s · 3.4 min left
+18,534,400/19,903,423 · recent loss 1.558 · 7,222 positions/s · 3.2 min left
+18,636,800/19,903,423 · recent loss 1.559 · 7,228 positions/s · 2.9 min left
+18,739,200/19,903,423 · recent loss 1.562 · 7,233 positions/s · 2.7 min left
+18,841,600/19,903,423 · recent loss 1.559 · 7,239 positions/s · 2.4 min left
+18,944,000/19,903,423 · recent loss 1.560 · 7,244 positions/s · 2.2 min left
+19,046,400/19,903,423 · recent loss 1.558 · 7,250 positions/s · 2.0 min left
+19,148,800/19,903,423 · recent loss 1.562 · 7,256 positions/s · 1.7 min left
+19,251,200/19,903,423 · recent loss 1.563 · 7,261 positions/s · 1.5 min left
+19,353,600/19,903,423 · recent loss 1.558 · 7,266 positions/s · 1.3 min left
+19,456,000/19,903,423 · recent loss 1.557 · 7,272 positions/s · 1.0 min left
+19,558,400/19,903,423 · recent loss 1.558 · 7,277 positions/s · 0.8 min left
+19,660,800/19,903,423 · recent loss 1.565 · 7,283 positions/s · 0.6 min left
+19,763,200/19,903,423 · recent loss 1.557 · 7,287 positions/s · 0.3 min left
+19,865,600/19,903,423 · recent loss 1.563 · 7,293 positions/s · 0.1 min left
+19,903,423/19,903,423 · recent loss 1.579 · 7,295 positions/s · 0.0 min left
+Saved the completed transformer checkpoint.

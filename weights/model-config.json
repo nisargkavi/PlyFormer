@@ -1,0 +1,7 @@
+{
+  "width": 96,
+  "layers": 8,
+  "heads": 4,
+  "hidden_width": 256,
+  "policy_width": 48
+}
